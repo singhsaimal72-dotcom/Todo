@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right,rgb(12, 69, 255));
+
+}
+
+body {
+   background: linear-gradient(rgb(119, 0, 255));
+}
+
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+
+h1 {
+    text-transform: capitalize;
+}
+
+strong {
+    text-transform: capitalize;
+    margin-left: auto;
+}
+
+.date {
+    text-transform: capitalize;
+}
+
+.addtask {
+    background: rgb(13, 34, 162);
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgb(37, 99, 235,0.3);
+    cursor: pointer;
+}
+
+.input {
+    height: 30px;
+    width: 420px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.input::placeholder {
+    padding: 5px;
+    
+}
+
+.input:focus {
+    border: 2px solid #1105f6;
+    outline: none;
+}
+
+.app-shell {
+    margin: auto;
+    padding-top: 5px;
+    max-width: 500px;
+    height: 500px;
+    max-height: 1000px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+ul {
+    list-style: none;
+    padding: 10px;
+    margin: 10px;
+    text-transform: capitalize;
+    border: 2px solid rgba(97, 95, 95, 0.303);
+    border-radius: 5px;
+    width: 450px;
+    height: 330px;
+    max-height: 600px;
+    margin: 22px;
+    overflow-y: auto;
+}
+
+li:hover {
+    padding: 10px;
+    border: 2px solid rgba(97, 95, 95, 0.303);
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgb(0, 0, 0,0.15);
+}
+
+span {
+    margin-left: 10px;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.list button {
+  margin: 10px;
+  background: rgb(13, 34, 162);
+  border-radius: 4px;
+  width: 50px;
+  
+}
