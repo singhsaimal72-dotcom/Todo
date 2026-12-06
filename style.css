@@ -109,3 +109,20 @@ li.completed span {
   width: 50px;
   
 }
+
+@media screen and (max-width: 440px) {
+    .app-shell {
+        width: 80%;
+        height: 400px;
+    }
+
+    .input {
+        width: 250px;
+    }
+
+    ul {
+        width: 250px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+}
